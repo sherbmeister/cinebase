@@ -1,0 +1,1 @@
+-- CineBase creates and migrates its tables automatically from lib.php.
