@@ -1,0 +1,3 @@
+# CineBase
+
+Repository seed.
