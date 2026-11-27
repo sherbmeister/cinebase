@@ -361,7 +361,7 @@ function header_view(?array $u): void {
   <link rel="icon" href="assets/icon.png?v=106">
   <link rel="apple-touch-icon" href="assets/icon.png?v=106">
   <link rel="stylesheet" href="assets/style.css?v=107">
-</head>
+<link rel="stylesheet" href="assets/support.css?v=20261127-inline4"></head>
 <body <?= $u ? 'data-user-id="'.(int)$u['id'].'" data-notify-app="'.(!empty($u['notify_app'])?'1':'0').'"' : '' ?>>
 <header class="topbar">
   <a class="brand" href="?page=dashboard"><img src="assets/icon.png?v=106" alt=""><span>CineBase</span></a>
@@ -382,8 +382,7 @@ function footer_view(): void { ?>
 </main>
 <footer class="footer">
   <div class="footer-brand"><img src="assets/icon.png?v=106" alt=""><span>&copy; 2026 CineBase v<?= APP_VERSION ?></span></div>
-  <div class="footer-links"><a href="mailto:mariuserbanica@proton.me">mariuserbanica@proton.me</a><span>&middot;</span><a href="https://mariusserbanica.co.uk/" target="_blank" rel="noopener">mariusserbanica.co.uk</a></div>
-<?= app_coffee_support_html('CineBase') ?>
+  <div class="footer-links"><a href="mailto:mariuserbanica@proton.me">mariuserbanica@proton.me</a><span>&middot;</span><a href="https://mariusserbanica.co.uk/" target="_blank" rel="noopener">mariusserbanica.co.uk</a><span aria-hidden="true">&middot;</span><?= app_coffee_support_html('CineBase') ?></div>
 </footer>
 <script src="assets/app.js?v=107" defer></script>
 </body></html>
