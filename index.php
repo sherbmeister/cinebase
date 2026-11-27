@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__ . '/support.php';
 require_once __DIR__ . '/lib.php';
 $pdo = db();
 $page = $_GET['page'] ?? (current_user() ? 'dashboard' : 'login');
@@ -379,6 +380,7 @@ function header_view(?array $u): void {
 
 function footer_view(): void { ?>
 </main>
+<?= app_coffee_support_html('CineBase') ?>
 <footer class="footer">
   <div class="footer-brand"><img src="assets/icon.png?v=106" alt=""><span>&copy; 2026 CineBase v<?= APP_VERSION ?></span></div>
   <div class="footer-links"><a href="mailto:mariuserbanica@proton.me">mariuserbanica@proton.me</a><span>&middot;</span><a href="https://mariusserbanica.co.uk/" target="_blank" rel="noopener">mariusserbanica.co.uk</a></div>
